@@ -1,0 +1,20 @@
+{
+    "name": "BURNLINE.Vehicles",
+    "rootNamespace": "BURNLINE.Vehicles",
+    "references": [
+        "BURNLINE.Utils",
+        "BURNLINE.Core",
+        "BURNLINE.Data",
+        "BURNLINE.Input",
+        "BURNLINE.Audio"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

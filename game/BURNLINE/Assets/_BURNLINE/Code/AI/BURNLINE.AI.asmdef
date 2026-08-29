@@ -1,0 +1,19 @@
+{
+    "name": "BURNLINE.AI",
+    "rootNamespace": "BURNLINE.AI",
+    "references": [
+        "BURNLINE.Utils",
+        "BURNLINE.Core",
+        "BURNLINE.Data",
+        "BURNLINE.Vehicles"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

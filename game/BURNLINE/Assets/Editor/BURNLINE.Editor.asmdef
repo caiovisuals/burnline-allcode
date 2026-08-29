@@ -1,0 +1,23 @@
+{
+    "name": "BURNLINE.Editor",
+    "rootNamespace": "BURNLINE.Editor",
+    "references": [
+        "BURNLINE.Utils",
+        "BURNLINE.Core",
+        "BURNLINE.Data",
+        "BURNLINE.Vehicles",
+        "BURNLINE.Gameplay",
+        "BURNLINE.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,24 @@
+# Raiz do monorepo BURNLINE.
+# Cada subprojeto tem o seu próprio .gitignore (game/, web/).
+
+# Sistema operacional
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Editores
+.idea/
+.vs/
+*.swp
+
+# Segredos (nunca commitar)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs e artefatos soltos
+*.log
+/tmp/

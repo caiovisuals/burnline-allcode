@@ -1,0 +1,20 @@
+{
+    "name": "BURNLINE.UI",
+    "rootNamespace": "BURNLINE.UI",
+    "references": [
+        "BURNLINE.Utils",
+        "BURNLINE.Core",
+        "BURNLINE.Data",
+        "BURNLINE.Localization",
+        "BURNLINE.Persistence"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

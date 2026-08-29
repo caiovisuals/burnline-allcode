@@ -1,43 +1,103 @@
-# blender models
-*.blend
-*.blend1
-*.blend2
-*.blend3
+# =============================================================
+# BURNLINE - Unity / Blender
+# =============================================================
 
-# unity
-**/Library/
-**/Temp/
-**/Obj/
-**/Build/
-**/Builds/
-**/Logs/
-**/UserSettings/
-**/MemoryCaptures/
+# ---------- Unity: pastas geradas ----------
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+**/[Cc]rashReports/
+**/[Bb]ee/
+**/artifacts/
 
-# Unity generated files
+# ---------- Unity: projetos/soluções de IDE ----------
 *.csproj
 *.unityproj
 *.sln
 *.suo
+*.tmp
 *.user
 *.userprefs
 *.pidb
 *.booproj
 *.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pdb.meta
+*.mdb.meta
 
-# generated files
+# ---------- Unity: símbolos/build que não devem ir pro repo ----------
+# (IL2CPP e Burst geram estas pastas nos builds)
+**/*_BackUpThisFolder_ButDontShipItWithYourGame/
+**/*_BurstDebugInformation_DoNotShip/
+**/*_DoNotShip/
+ExportedObj/
+sysinfo.txt
+crashlytics-build.properties
+*.unitypackage
+*.apk
+*.aab
+*.ipa
+*.app
+*.stackdump
+
+# ---------- Unity: Addressables ----------
+# A config (Assets/AddressableAssetsData) DEVE ser versionada;
+# o que é gerado no build, não.
+**/[Aa]ssets/[Ss]treamingAssets/aa/
+**/[Aa]ssets/[Ss]treamingAssets/aa.meta
+**/[Aa]ssets/AddressableAssetsData/*/*.bin*
+**/[Aa]ssets/AddressableAssetsData/link.xml*
+**/[Ss]erverData/
+*.buildreport
+
+# ---------- Unity: ferramentas ----------
+**/[Aa]ssets/AssetStoreTools*
+**/[Aa]ssets/[Pp]lugins/[Ee]ditor/JetBrains*
+**/[Cc]odeCoverage/
+InitTestScene*
+.utmp/
+
+# ---------- Blender ----------
+# ATENÇÃO: hoje os .blend NÃO são versionados. Veja a nota em game/README.md
+# antes de manter esta decisão — eles são a fonte de verdade da arte 3D.
+*.blend
+*.blend1
+*.blend2
+*.blend3
+*.blend@
+
+# ---------- Android / Gradle ----------
+.gradle/
+local.properties
+
+# ---------- IDEs / editores ----------
 .vs/
-.vscode/
-
-.DS_Store
-Thumbs.db
-Desktop.ini
 .idea/
+.consulo/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
 
-/Build/
-/Builds/
-/Releases/
+# ---------- Sistema operacional ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
 
+# ---------- Logs e segredos ----------
+*.log
 .env
 .env.*
 !.env.example

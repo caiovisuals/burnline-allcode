@@ -1,0 +1,17 @@
+{
+    "name": "BURNLINE.Localization",
+    "rootNamespace": "BURNLINE.Localization",
+    "references": [
+        "BURNLINE.Utils",
+        "BURNLINE.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
