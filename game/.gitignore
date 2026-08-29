@@ -1,2 +1,43 @@
 # blender models
-.blend
+*.blend
+*.blend1
+*.blend2
+*.blend3
+
+# unity
+**/Library/
+**/Temp/
+**/Obj/
+**/Build/
+**/Builds/
+**/Logs/
+**/UserSettings/
+**/MemoryCaptures/
+
+# Unity generated files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# generated files
+.vs/
+.vscode/
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+
+/Build/
+/Builds/
+/Releases/
+
+.env
+.env.*
+!.env.example
