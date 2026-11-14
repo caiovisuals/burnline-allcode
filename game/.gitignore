@@ -3,41 +3,89 @@
 *.blend1
 *.blend2
 *.blend3
+*.blend@
 
 # unity
-**/Library/
-**/Temp/
-**/Obj/
-**/Build/
-**/Builds/
-**/Logs/
-**/UserSettings/
-**/MemoryCaptures/
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+**/[Cc]rashReports/
+**/[Bb]ee/
+**/artifacts/
 
 # Unity generated files
 *.csproj
 *.unityproj
 *.sln
 *.suo
+*.tmp
 *.user
 *.userprefs
 *.pidb
 *.booproj
 *.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pdb.meta
+*.mdb.meta
+
+# IL2CPP and burst
+**/*_BackUpThisFolder_ButDontShipItWithYourGame/
+**/*_BurstDebugInformation_DoNotShip/
+**/*_DoNotShip/
+ExportedObj/
+sysinfo.txt
+crashlytics-build.properties
+*.unitypackage
+*.apk
+*.aab
+*.ipa
+*.app
+*.stackdump
+
+**/[Aa]ssets/[Ss]treamingAssets/aa/
+**/[Aa]ssets/[Ss]treamingAssets/aa.meta
+**/[Aa]ssets/AddressableAssetsData/*/*.bin*
+**/[Aa]ssets/AddressableAssetsData/link.xml*
+**/[Ss]erverData/
+*.buildreport
+
+**/[Aa]ssets/AssetStoreTools*
+**/[Aa]ssets/[Pp]lugins/[Ee]ditor/JetBrains*
+**/[Cc]odeCoverage/
+InitTestScene*
+.utmp/
+
+# android and gradle
+.gradle/
+local.properties
 
 # generated files
 .vs/
-.vscode/
+.idea/
+.consulo/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
 
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
 Thumbs.db
+ehthumbs.db
 Desktop.ini
-.idea/
 
-/Build/
-/Builds/
-/Releases/
-
+# logs and secrets
+*.log
 .env
 .env.*
 !.env.example

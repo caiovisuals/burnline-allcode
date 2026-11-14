@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# edit
+.idea/
+.vs/
+*.swp
+
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# logs
+*.log
+/tmp/
